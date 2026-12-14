@@ -8,7 +8,11 @@
 **Course:** Computer Science and Engineering
 
 
-<img width="1200" height="628" alt="AnimatedLogoCodingGIFbyDataCamp" src="https://github.com/user-attachments/assets/9dda0773-6f7f-4338-855c-8d22887f3fee" />
+
+<img width="1200" height="628" alt="AnimatedLogoCodingGIFbyDataCamp" src="https://github.com/user-attachments/assets/acb3bca5-2388-4288-9eea-d64c3f84ac34" />
+
+
+
 
 
 ## Project Overview 🪶
@@ -110,9 +114,8 @@ The Data Digger project demonstrates the basic operations of a relational e-comm
 GIVE STAR IF YOU LIKE IT ✨✨✨✨✨
 
 
+<img width="460" height="480" alt="HappySuperStarGIFbyjoeyahlbum" src="https://github.com/user-attachments/assets/2c1752f7-d557-49e7-9554-86295c75785b" />
 
-
-<img width="460" height="480" alt="HappySuperStarGIFbyjoeyahlbum" src="https://github.com/user-attachments/assets/5dd5f36e-24d6-4a11-bd1b-255a605f25a3" />
 
 manipulation, filtering, sorting, aggregate functions, joins, and primary/foreign-key constraints
 
